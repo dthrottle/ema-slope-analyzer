@@ -1,0 +1,1 @@
+# ema-slope-analyzer
