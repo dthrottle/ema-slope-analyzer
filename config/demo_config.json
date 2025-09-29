@@ -1,0 +1,24 @@
+{
+  "tickers": [
+    "AAPL",
+    "MSFT"
+  ],
+  "ema_length": 20,
+  "slope_window": 5,
+  "forecast_days": 10,
+  "risk_thresholds": {
+    "low": 0.1,
+    "medium": 0.3
+  },
+  "chart_settings": {
+    "width": 12,
+    "height": 8,
+    "dpi": 300,
+    "style": "seaborn-v0_8"
+  },
+  "output_settings": {
+    "save_charts": true,
+    "save_reports": true,
+    "timestamp_files": true
+  }
+}

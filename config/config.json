@@ -1,0 +1,43 @@
+{
+  "analysis_settings": {
+    "ema_length": 50,
+    "lookback": 10,
+    "update_frequency": "daily",
+    "projection_horizon": 15,
+    "slope_analysis_interval": 10
+  },
+  "data_settings": {
+    "tickers": ["AAPL", "MSFT", "GOOGL", "TSLA", "SPY"],
+    "data_source_type": "yahoo",
+    "data_directory": "data",
+    "price_column": "close",
+    "date_column": "date",
+    "yahoo_settings": {
+      "period": "1y",
+      "start_date": null,
+      "end_date": null
+    }
+  },
+  "output_settings": {
+    "output_directory": "output",
+    "generate_charts": true,
+    "generate_reports": true,
+    "chart_format": "png",
+    "chart_dpi": 300,
+    "report_format": "csv"
+  },
+  "visualization_settings": {
+    "figure_size": [12, 8],
+    "risk_colors": {
+      "Low": "#28a745",
+      "Medium": "#ffc107", 
+      "High": "#dc3545"
+    },
+    "show_regression_line": true,
+    "show_inflection_point": true
+  },
+  "risk_thresholds": {
+    "low_risk_min_horizon": 10,
+    "medium_risk_max_horizon": 15
+  }
+}

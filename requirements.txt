@@ -1,0 +1,21 @@
+# EMA Slope Analyzer Requirements
+
+# Core data processing and analysis
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Market data fetching
+yfinance>=0.2.18
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Date/time handling (included with pandas, but explicit for clarity)
+python-dateutil>=2.8.0
+
+# Logging and system utilities (built-in, but dependencies may need them)
+pathlib
+
+# Optional: For enhanced data validation and processing
+scipy>=1.8.0
